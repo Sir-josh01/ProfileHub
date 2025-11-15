@@ -1,36 +1,85 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Profile Display
 
-## Getting Started
 
-First, run the development server:
+## Table of contents
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- [Overview](#overview)
+  - [The challenge](#the-challenge)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Continued development](#continued-development)
+  - [Useful resources](#useful-resources)
+- [Author](#author)
+- [Acknowledgments](#acknowledgments)
+
+## Overview
+
+Designing an age calculator that calculates one from age from the correct data inputed from the years, months and days.
+
+### The challenge
+
+
+
+### Screenshot
+
+![](./Screenshots/)
+
+
+
+### Links
+
+- Solution URL: [Add solution URL here](https://github.com/Sir-josh01/)
+- Live Site URL: [Add live site URL here](https://sir-josh01.github.io//)
+
+## My process
+- structure by HTML, designs and color by CSS and javascript handles the functionality and animation.
+### Built with
+
+- Semantic HTML5 markup
+- CSS custom properties
+- Flexbox
+
+### What I learned
+
+
+
+```html
+
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+```css
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```js
 
-## Learn More
+```
 
-To learn more about Next.js, take a look at the following resources:
+```react.js
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Continued development
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Useful resources
+
+- [Example resource 1](https://www.w3school/cssMediaquery.com) - 
+- [Example resource 2](https://www.w3school/CSS-animation.com) - 
+
+
+## Author
+
+- Website - [Add your name here](https://www.your-site.com)
+- Frontend Mentor - [@sir_josh01](https://www.frontendmentor.io/profile/sir_josh01)
+- Twitter - [@sir_josh01](https://www.twitter.com/Sir_josh01)
+- LinkedIn - [@sir_josh01](https://www.linkedIn.com/in/Sir-josh01)
+
+
+## Acknowledgments
+
+

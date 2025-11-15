@@ -35,6 +35,7 @@ export default async function page(props: paramProps) {
   if (!user) {
     notFound();
   }
+  
   return (
     <div>
       <h2 className="font-bold text-[20px] mb-4">Skills/Equipment and Details</h2>

@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <>
       <div>
-        <h1 className={styles.title}>Homepage</h1>
+        <h1 className={styles.title}>Homepage for Profile</h1>
         <div className={styles.text}>
           <h2>🏡 My Home Base</h2>
           My digital environment is built on modern web standards utilizing
@@ -22,7 +22,7 @@ export default function Home() {
           actionable solutions.
         </p>
 
-        <Link className={styles.btn} href="/ninjas">
+        <Link className={styles.btn} href="/profile">
           See Ninja listing
         </Link>
       </div>
