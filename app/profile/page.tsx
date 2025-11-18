@@ -1,29 +1,26 @@
+
 import React from "react";
-import users from "../data/data.json";
-import Link from "next/link";
-import styles from "@/app/styles/ninja.module.css";
+import profilesData from "@/app/data/data.json"; 
+import Link from "next/link"; 
 
 export const metadata = {
-  title: "Ninja Listing",
+  title: "Profiles | ProfileHub",
 };
 
-export default function page() {
-  const data = users;
-
-  return (
-    <>
-      <div>
-        <h2 className="text-[20px] font-bold mb-2">👤 The Efficiency Enforcer - Profile</h2>
-        <div>
-          {data.map((user) => (
-            <div key={user.id} className={styles.nameBox}>
-              <Link href={`/ninjas/${user.id}`}>
-                <h3 className={styles.nameLink}>{user.name}</h3>
-              </Link>
-            </div>
-          ))}
+const ProfileCard = ({ profile }) => (
+    <Link href={`/profiles/${profile.id}`} className="profile-card">
+        <div className="profile-avatar">
+            <span>{profile.name.charAt(0)}</span>
         </div>
-      </div>
-    </>
-  );
-}
+        <div className="profile-info">
+            <h3 className="profile-name">{profile.name}</h3>
+            <p className="profile-role">{profile.role}</p> 
+        </div>
+    </Link>
+);
+
+
+
+
+
+
