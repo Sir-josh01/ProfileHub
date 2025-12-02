@@ -1,21 +1,29 @@
 'use client'; 
 
 import React, { useState, useEffect } from "react";
-import Link from "next/link"; 
+// import Link from "next/link"; 
 import profilesData from "@/app/data/data.json"; 
 import ProfileCard from "@/components/profileCard";
 
+interface Profile {
+  id: number;
+  name: string;
+  username: string;
+}
+
+const initialProfiles : Profile[] = profilesData as Profile[]; 
+
 export default function ProfilesPage() {
   const [searchTerm, setSearchTerm] = useState('');
-  const [filteredProfiles, setFilteredProfiles] = useState(profilesData);
+  const [filteredProfiles, setFilteredProfiles] = useState<Profile[]>(initialProfiles);
   
   useEffect(() => {
     const termLower = searchTerm.toLowerCase();
     
     // Filter by name or role
-    const results = profilesData.filter(profile =>
+    const results = initialProfiles.filter((profile: Profile) =>
       profile.name.toLowerCase().includes(termLower) ||
-      profile.role.toLowerCase().includes(termLower)
+      profile.username.toLowerCase().includes(termLower)
     );
 
     setFilteredProfiles(results);

@@ -1,9 +1,19 @@
 // app/components/ProfileCard.js
 import Link from 'next/link';
-import Image from 'next/image';
+// import Image from 'next/image';
 
+interface profile {
+  id: number,
+  name: string,
+  username: string
+};
 
-export default function ProfileCard({ profile }) {
+type ProfileBag = {
+  profile: profile
+}
+
+export default function ProfileCard({ profile }: ProfileBag) {
+  // console.log(profile)
   return (
     <Link href={`/profiles/${profile.id}`} passHref>
       <div className="profile-card">
@@ -20,10 +30,12 @@ export default function ProfileCard({ profile }) {
         {/* Profile Details */}
         <div className="profile-details">
           <h3 className="profile-name">{profile.name}</h3>
-          <p className="profile-role">{profile.role}</p>
+          <p className="profile-role">{profile.username}</p>
         </div>
 
       </div>
     </Link>
+
+     
   );
 }
